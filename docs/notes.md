@@ -17,3 +17,7 @@ At K=1 training accuracy is 1.0 because each training point's nearest neighbor i
 
 ## Part 10
 K=3 has the highest test accuracy, but the test set must stay unseen while choosing K. Cross-validation on the training data selects K=7, so I report K=7.
+
+
+## Part 11
+Without scaling, accuracy drops for K=3, 5 and 7. Large features such as mean area dominate the distance, while small ones such as mean smoothness barely count. This agrees with my prediction in Part 4.
