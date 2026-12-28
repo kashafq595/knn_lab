@@ -14,3 +14,6 @@ I predict that mean area will affect the distance much more, because its values 
 
 ## Part 9
 At K=1 training accuracy is 1.0 because each training point's nearest neighbor is itself (distance 0), so it gets its own label. This does not mean the model is better on new data.
+
+## Part 10
+K=3 has the highest test accuracy, but the test set must stay unseen while choosing K. Cross-validation on the training data selects K=7, so I report K=7.
