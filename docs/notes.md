@@ -21,3 +21,6 @@ K=3 has the highest test accuracy, but the test set must stay unseen while choos
 
 ## Part 11
 Without scaling, accuracy drops for K=3, 5 and 7. Large features such as mean area dominate the distance, while small ones such as mean smoothness barely count. This agrees with my prediction in Part 4.
+
+## Conclusion
+My KNN class gave the same predictions as scikit-learn for every tested K. Cross-validation selected K=7. Scaling improved test accuracy because it stops large features from dominating the distance. This lab is for learning only, not for medical diagnosis.
